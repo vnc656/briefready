@@ -1,0 +1,9 @@
+{
+  "name": "briefready-round3",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BriefReady saved briefs (Netlify Identity + Blobs) and read-only client links",
+  "dependencies": {
+    "@netlify/blobs": "11.1.10"
+  }
+}
