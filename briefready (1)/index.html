@@ -238,11 +238,13 @@ body{background:radial-gradient(1200px 600px at 10% -10%,rgba(122,31,43,.07),tra
 .p2-list{list-style:none;padding:0;margin:8px 0}
 .p2-list li{padding:2px 0}
 </style>
-<style id="secx">.sec-nav{display:flex;gap:14px;justify-content:center;padding:10px 16px;font-size:14px}.sec-nav a{color:var(--brand-text,var(--brand));text-decoration:none}.info{margin:28px 0;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--card)}.info h2{margin:0 0 10px;font-size:20px}.info ul{margin:0;padding-left:20px}.info li{margin:6px 0}.info details{border-top:1px solid var(--line);padding:10px 0}.info summary{cursor:pointer;font-weight:600}.info p{margin:6px 0 0;color:var(--muted)}</style>
+<style id="secx">.sec-nav{display:flex;gap:14px;justify-content:center;padding:10px 16px;font-size:14px}.sec-nav a{color:var(--brand-text,var(--brand));text-decoration:none}.info{margin:28px 0;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--card)}.info h2{margin:0 0 10px;font-size:20px}.info ul{margin:0;padding-left:20px}.info li{margin:6px 0}.info details{border-top:1px solid var(--line);padding:10px 0}.info summary{cursor:pointer;font-weight:600}.info p{margin:6px 0 0;color:var(--muted)}.site-ft{margin:32px 0 16px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between;font-size:14px;color:var(--muted)}.site-ft nav{display:flex;flex-wrap:wrap;gap:12px}.site-ft a{color:var(--brand-text,var(--brand));text-decoration:none}</style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0F5C6E">
 <link rel="apple-touch-icon" href="icon-192.png">
 
+<style id="faqx">.faq-split{display:grid;grid-template-columns:1fr 1.4fr;gap:28px;margin:28px 0;padding:24px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.faq-head h2{margin:0 0 10px;font-size:30px;line-height:1.15;color:var(--ink)}.faq-head p{margin:0;color:var(--muted)}.faq-head a{color:var(--brand-text,var(--brand))}.faq-list details{background:var(--soft);border-left:4px solid var(--gold);border-radius:8px;margin:0 0 8px;padding:12px 14px}.faq-list summary{cursor:pointer;font-weight:600;color:var(--ink)}.faq-list p{margin:8px 0 0;color:var(--muted)}.cta-band{margin:28px 0;padding:36px 26px;border-radius:14px;background:linear-gradient(135deg,var(--brand),#0A3D4A);color:#fff}.cta-band h2{margin:0 0 18px;font-size:28px;line-height:1.2;max-width:22ch}.cta-btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.cta-main{background:var(--gold);color:#12232E;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}.cta-ghost{color:#fff;text-decoration:none;font-weight:600}@media (max-width:720px){.faq-split{grid-template-columns:1fr;padding:18px}.faq-head h2{font-size:24px}.cta-band h2{font-size:22px}}</style>
+<style id="ckx">.checks{margin:28px 0;padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.checks h2{margin:0 0 14px;font-size:24px;color:var(--ink)}.ck-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.ck-tabs button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--soft);color:var(--ink);padding:7px 14px;border-radius:999px;cursor:pointer}.ck-tabs button[aria-selected=true]{background:var(--brand);color:#fff;border-color:var(--brand)}.ck-tabs button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.ck-panel{border-left:4px solid var(--gold);padding:4px 0 4px 16px}.ck-text{margin:0 0 14px;color:var(--ink);font-size:16px;line-height:1.5}.ck-example{background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:14px}.ex-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.ex-q{font-family:ui-monospace,Consolas,monospace;color:var(--ink)}.ex-arrow{color:var(--muted)}.ex-tag{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--soft);color:var(--ink)}.ex-tag.ok{background:var(--okbg);color:var(--ok)}.ex-tag.warn{background:var(--warnbg);color:var(--warn)}.ex-tag.bad{background:var(--badbg);color:var(--bad)}.ex-list{list-style:none;margin:0;padding:0}.ex-list li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);color:var(--ink)}.ex-list li:last-child{border-bottom:0}</style>
 </head>
 <body>
 <header class="top">
@@ -293,6 +295,8 @@ body{background:radial-gradient(1200px 600px at 10% -10%,rgba(122,31,43,.07),tra
 <li><b>Statement of work</b> export, ready to send to the client.</li>
 <li><b>Dark mode</b> and a short demo tour for first-time users.</li>
 </ul></section>
+<section class="info" id="about"><h2>About</h2>
+<p>BriefReady helps you turn an unclear client message into a clear plan. It finds what is missing, vague or conflicting, and gives you the questions to ask before you estimate or start work.</p></section>
 <section class="info" id="privacy"><h2>Privacy</h2>
 <ul>
 <li><b>Offline mode</b> runs in your browser. The request text is not sent to any server.</li>
@@ -300,13 +304,60 @@ body{background:radial-gradient(1200px 600px at 10% -10%,rgba(122,31,43,.07),tra
 <li><b>Saved briefs</b> stay in this browser unless you are signed in, in which case they are stored in your account.</li>
 <li><b>Client links</b> are read-only, and you choose whether to create one.</li>
 </ul></section>
-<section class="info" id="faq"><h2>FAQ</h2>
+<section class="faq-split" id="faq">
+<div class="faq-head"><h2>Common questions, answered.</h2><p>Something else? <a href="https://github.com/vnc656/briefready/issues" target="_blank" rel="noopener">Open an issue on GitHub.</a></p></div>
+<div class="faq-list">
 <details><summary>Do I need an account?</summary><p>No. The offline check works without signing in. Sign in only for saved briefs, client links and hybrid AI.</p></details>
-<details><summary>Does BriefReady replace the client conversation?</summary><p>No. It shows what is missing or unclear, so you can ask the client the right questions before you estimate or start work.</p></details>
-<details><summary>Can the AI invent requirements?</summary><p>Every AI item must quote your text. The browser checks each quote and drops any item it cannot find in your request.</p></details>
-<details><summary>Why is hybrid AI sometimes unavailable?</summary><p>You may have used the daily limit of 20 AI checks, or the site may not have the AI key set up yet. The offline check still works in both cases.</p></details>
+<details><summary>Where is my data stored?</summary><p>Offline, your request stays in your browser. Saved briefs are kept in this browser, or in your account if you are signed in.</p></details>
+<details><summary>Can the AI make things up?</summary><p>Every AI item must quote your text. The browser checks each quote and drops any item it cannot find in your request.</p></details>
+<details><summary>Does it work with Hinglish and Tanglish?</summary><p>Yes. It also reads English, Tamil and Hindi, including mixed forms such as Tanglish and Hinglish.</p></details>
+<details><summary>Can I use it on my phone?</summary><p>Yes. The layout works on phones, and you can install it to your home screen from the browser menu.</p></details>
+<details><summary>What happens if the AI is down or the limit is reached?</summary><p>The offline check still runs in full. Hybrid AI has a daily limit of 20 checks per signed-in user.</p></details>
+<details><summary>Does it replace talking to the client?</summary><p>No. It shows what is missing or unclear, so you know what to ask before you estimate or start work.</p></details>
+</div></section>
+<section class="checks" id="checks" aria-labelledby="checks-h">
+<h2 id="checks-h">What the check looks for</h2>
+<div class="ck-tabs" role="tablist" aria-label="Check types">
+<button role="tab" aria-selected="true" data-ck="0">Your words</button>
+<button role="tab" aria-selected="false" data-ck="1">Vague words</button>
+<button role="tab" aria-selected="false" data-ck="2">Missing decisions</button>
+<button role="tab" aria-selected="false" data-ck="3">Languages</button>
+<button role="tab" aria-selected="false" data-ck="4">Questions</button>
+</div>
+<div class="ck-panel" role="tabpanel">
+<p class="ck-text" id="ck-text"></p>
+<div class="ck-example" id="ck-example"></div>
+</div>
 </section>
+<script id="ckjs">(function(){
+var items=[
+{t:"Every confirmed item quotes your exact words. The browser checks each quote against your message, and any item without a match is dropped.",
+ ex:'<div class="ex-row"><span class="ex-q">"mobile app chahiye"</span><span class="ex-arrow">&rarr;</span><span class="ex-tag ok">Confirmed: mobile app</span></div>'},
+{t:"Words such as modern, fast or easy mean different things to different people. They are marked Unclear, with a question to ask the client.",
+ ex:'<div class="ex-row"><span class="ex-q">"modern look"</span><span class="ex-arrow">&rarr;</span><span class="ex-tag warn">Unclear: what does modern mean?</span></div>'},
+{t:"Each kind of project has its own list of decisions. Anything the message skips shows up as a missing decision.",
+ ex:'<ul class="ex-list"><li><span>Pages</span><span class="ex-tag bad">Missing</span></li><li><span>Budget</span><span class="ex-tag bad">Missing</span></li><li><span>Who approves</span><span class="ex-tag bad">Missing</span></li></ul>'},
+{t:"Reads English, Tamil, Hindi, Hinglish and Tanglish. Quotes stay in the client's own words, so you can check them.",
+ ex:'<div class="ex-row"><span class="ex-q">"ek simple website"</span><span class="ex-arrow">&rarr;</span><span class="ex-tag ok">Confirmed: simple website</span></div>'},
+{t:"No more than seven questions, ordered by how much each answer changes the work. Tap an option to copy it into your reply.",
+ ex:'<ol class="ex-list"><li><span>Which pages do you need?</span><span class="ex-tag">High impact</span></li><li><span>What budget range is set?</span><span class="ex-tag">Medium</span></li></ol>'}
+];
+var tabs=document.querySelectorAll('.ck-tabs [role=tab]');
+function show(i){
+  tabs.forEach(function(b,j){b.setAttribute('aria-selected',j===i?'true':'false');});
+  document.getElementById('ck-text').textContent=items[i].t;
+  document.getElementById('ck-example').innerHTML=items[i].ex;
+}
+tabs.forEach(function(b,i){b.addEventListener('click',function(){show(i);});
+  b.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;tabs[n].focus();show(n);}});});
+show(0);
+})();</script>
+<section class="cta-band" aria-label="Get started"><h2>Turn the next vague message into a clear plan.</h2>
+<div class="cta-btns"><a class="cta-main" href="#req">Try the offline check</a><a class="cta-ghost" href="#features">See the features &rarr;</a></div></section>
 </main>
+<footer class="site-ft"><span>&copy; 2026 BriefReady</span>
+<nav aria-label="Footer"><a href="#about">About</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a><a href="https://github.com/vnc656/briefready" target="_blank" rel="noopener">Source code</a><a href="https://github.com/vnc656/briefready/issues" target="_blank" rel="noopener">Contact</a></nav></footer>
+
 <div id="printArea"></div>
 <div class="tour hidden" id="tour" role="dialog" aria-live="polite"></div>
 <div class="toast" id="toast"></div>
