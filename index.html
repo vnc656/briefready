@@ -238,12 +238,14 @@ body{background:radial-gradient(1200px 600px at 10% -10%,rgba(122,31,43,.07),tra
 .p2-list{list-style:none;padding:0;margin:8px 0}
 .p2-list li{padding:2px 0}
 </style>
+<style id="secx">.sec-nav{display:flex;gap:14px;justify-content:center;padding:10px 16px;font-size:14px}.sec-nav a{color:var(--brand-text,var(--brand));text-decoration:none}.info{margin:28px 0;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--card)}.info h2{margin:0 0 10px;font-size:20px}.info ul{margin:0;padding-left:20px}.info li{margin:6px 0}.info details{border-top:1px solid var(--line);padding:10px 0}.info summary{cursor:pointer;font-weight:600}.info p{margin:6px 0 0;color:var(--muted)}</style>
 </head>
 <body>
 <header class="top">
-  <div class="brand"><div class="logo">bX</div><div><h1>BriefReady</h1><p>From unclear requests to clear project plans</p></div></div>
+  <div class="brand"><div class="logo">BR</div><div><h1>BriefReady</h1><p>From unclear requests to clear project plans</p></div></div>
   <div class="hdr-actions"><button class="btn sm" id="tourBtn" type="button">Demo tour</button> <button class="btn sm" id="themeBtn" type="button">Dark</button></div>
 </header>
+<nav class="sec-nav" aria-label="Page sections"><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a></nav>
 <main class="wrap">
   <section class="card">
     <div class="row between"><h2>1 &middot; Paste the client's request</h2><span id="langBadge" class="badge hidden"></span></div>
@@ -275,6 +277,28 @@ body{background:radial-gradient(1200px 600px at 10% -10%,rgba(122,31,43,.07),tra
     <div class="tabs" id="tabs"></div>
     <div id="view" style="padding-top:16px"></div>
   </section>
+<section class="info" id="features"><h2>Features</h2>
+<ul>
+<li><b>Four-stage check:</b> extracts requirements, flags vague terms, missing decisions and conflicts, verifies each finding against your exact wording, then builds the brief.</li>
+<li><b>Clarification questions</b> ranked by priority, with a ready-to-send client reply for WhatsApp or email.</li>
+<li><b>Languages:</b> English, Tamil, Hindi, Hinglish and Tanglish.</li>
+<li><b>Feasibility and conflict checks:</b> flags deadlines that look tight, budgets that don't match the scope, and requests that contradict each other.</li>
+<li><b>Scope tracking:</b> log changes to a brief and see the effect on effort, cost and deadline.</li>
+<li><b>Works offline</b> with no sign-in. Optional hybrid AI and saved briefs are available when you sign in.</li>
+</ul></section>
+<section class="info" id="privacy"><h2>Privacy</h2>
+<ul>
+<li><b>Offline mode</b> runs in your browser. The request text is not sent to any server.</li>
+<li><b>Hybrid AI</b> sends the request text to an AI provider, only when you are signed in and switch it on. The provider key stays on the server and is never shown in the browser.</li>
+<li><b>Saved briefs</b> stay in this browser unless you are signed in, in which case they are stored in your account.</li>
+<li><b>Client links</b> are read-only, and you choose whether to create one.</li>
+</ul></section>
+<section class="info" id="faq"><h2>FAQ</h2>
+<details><summary>Do I need an account?</summary><p>No. The offline check works without signing in. Sign in only for saved briefs, client links and hybrid AI.</p></details>
+<details><summary>Does BriefReady replace the client conversation?</summary><p>No. It shows what is missing or unclear, so you can ask the client the right questions before you estimate or start work.</p></details>
+<details><summary>Can the AI invent requirements?</summary><p>Every AI item must quote your text. The browser checks each quote and drops any item it cannot find in your request.</p></details>
+<details><summary>Why is hybrid AI sometimes unavailable?</summary><p>You may have used the daily limit of 20 AI checks, or the site may not have the AI key set up yet. The offline check still works in both cases.</p></details>
+</section>
 </main>
 <div id="printArea"></div>
 <div class="tour hidden" id="tour" role="dialog" aria-live="polite"></div>
